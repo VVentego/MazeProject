@@ -7,9 +7,9 @@ using Newtonsoft.Json;
 
 public class MazeLoader : MonoBehaviour
 {
-    private string baseUrl = "http://192.168.0.102/MazeProject/api/Maze/";
-    public string wallTextureUrl = "http://192.168.0.102/images/BrickTexture.jpg";
-    public string tileTextureUrl = "http://192.168.0.102/images/Grass-Seamless.jpg";
+    private string baseUrl = "http://localhost/MazeWebservice/api/Maze/";
+    public string wallTextureUrl = "http://localhost/images/BrickTexture.jpg";
+    public string tileTextureUrl = "http://localhost/images/Grass-Seamless.jpg";
 
     public Texture2D wallTexture;
     public Texture2D tileTexture;
@@ -83,7 +83,11 @@ public class MazeLoader : MonoBehaviour
 
             MeshRenderer rend = tileObj.GetComponent<MeshRenderer>();
             Texture texture = (tile.TileType == "W") ? wallTexture : tileTexture;
-            rend.material.mainTexture = texture;
+
+            Material mobileMat = new Material(Shader.Find("Mobile/Diffuse"));
+            mobileMat.mainTexture = texture;
+
+            rend.material = mobileMat;
         }
     }
 }

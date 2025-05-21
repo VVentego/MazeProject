@@ -352,8 +352,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9fdf4b6bee3df2f40ad1c486bc95430e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  wallTextureUrl: http://192.168.0.102/images/BrickTexture.jpg
-  tileTextureUrl: http://192.168.0.102/images/Grass-Seamless.jpg
+  wallTextureUrl: http://localhost/images/BrickTexture.jpg
+  tileTextureUrl: http://localhost/images/Grass-Seamless.jpg
   wallTexture: {fileID: 0}
   tileTexture: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
