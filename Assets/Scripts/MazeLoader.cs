@@ -8,8 +8,8 @@ using Newtonsoft.Json;
 public class MazeLoader : MonoBehaviour
 {
     private string baseUrl = "http://localhost/MazeWebservice/api/Maze/";
-    public string wallTextureUrl = "http://localhost/images/BrickTexture.jpg";
-    public string tileTextureUrl = "http://localhost/images/Grass-Seamless.jpg";
+    public string wallTextureUrl = "http://localhost/MazeWebservice/api/images/BrickTexture.jpg";
+    public string tileTextureUrl = "http://localhost/MazeWebservice/api/images/Grass-Seamless.jpg";
 
     public Texture2D wallTexture;
     public Texture2D tileTexture;
